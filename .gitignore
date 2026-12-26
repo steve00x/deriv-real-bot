@@ -1,6 +1,9 @@
 node_modules/
-*.log
-# Local settings and backups (may hold your API token) - never commit these.
+.next/
+dist/
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+.DS_Store
