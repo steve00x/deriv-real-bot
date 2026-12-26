@@ -7,3 +7,7 @@ dist/
 *.pem
 *.key
 .DS_Store
+
+.data/
+next-env.d.ts
+*.tsbuildinfo

@@ -1,7 +1,7 @@
 # TAPA: agreed plan
 
 ## Order of work
-1. **Accounts, location and database**: phone number and SMS code, a separate role for each kind of user
+1. **Accounts, location and database**: phone number and SMS code, a separate role for each kind of user. **Built.**
 2. **Shop**: products, sellers, admin, M-Pesa
 3. **Deliveries**: riders, seals, codes, payouts
 4. **Influencers and agents**
